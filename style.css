@@ -1,0 +1,14 @@
+/* 색 테마 5종 — 제작 화면과 공개 홈페이지가 같이 쓴다 */
+:root,[data-theme=dark]{--bg:#101014;--panel:#18181f;--card:#19191f;--field:#22222b;--line:#3a3a46;--text:#eeeeee;--mut:#999999;--accent:#e8c56a;--on-accent:#111111;--link:#e8c56a;--link2:#88ffdd;--err:#ff9999}
+[data-theme=windows]{--bg:#f3f3f3;--panel:#dbeafa;--card:#ffffff;--field:#ffffff;--line:#c5d3e3;--text:#1b1b1b;--mut:#5c6670;--accent:#0067c0;--on-accent:#ffffff;--link:#005a9e;--link2:#106ebe;--err:#c42b1c}
+[data-theme=light]{--bg:#faf9f6;--panel:#f0ede6;--card:#ffffff;--field:#ffffff;--line:#d8d3c8;--text:#222222;--mut:#6b665e;--accent:#7a4b12;--on-accent:#ffffff;--link:#8a5a14;--link2:#276a63;--err:#b3261e}
+[data-theme=forest]{--bg:#0f1a15;--panel:#15261e;--card:#172a21;--field:#1e362a;--line:#35533f;--text:#e8f1ea;--mut:#9db5a5;--accent:#8fd19e;--on-accent:#0b140f;--link:#a9e0b5;--link2:#e3d28a;--err:#ffab9a}
+[data-theme=rose]{--bg:#fff5f7;--panel:#ffe4ea;--card:#ffffff;--field:#ffffff;--line:#f0c4cf;--text:#33161f;--mut:#825c67;--accent:#c2255c;--on-accent:#ffffff;--link:#a61e4d;--link2:#7048a8;--err:#c92a2a}
+@media print{.themes,.langs{display:none}body{background:#fff;color:#000}video{display:none}}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,'Malgun Gothic',sans-serif;line-height:1.65}
+main{max-width:980px;margin:0 auto;padding:24px}a{color:var(--link)}
+.hero{display:flex;gap:28px;align-items:flex-end;flex-wrap:wrap}.hero img{width:300px;max-width:100%;border-radius:14px}
+h1{font-size:2.4rem;margin:0}h2{border-bottom:1px solid var(--line);padding-bottom:6px;margin-top:42px}p.t{white-space:pre-line}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+figure{margin:0;background:var(--card);border-radius:12px;overflow:hidden}figure img,figure video{width:100%;display:block}
+figcaption{padding:8px 12px;font-size:.85rem;color:var(--mut)}.langs{text-align:right}.langs button{background:none;border:1px solid var(--line);color:var(--text);border-radius:6px;padding:3px 10px;margin-left:4px;cursor:pointer}
+.langs button.on{background:var(--accent);color:var(--on-accent)}.note{font-size:.8rem;color:var(--mut);margin-top:40px}.themes{text-align:right;margin-top:6px}.themes button{width:22px;height:22px;border-radius:50%;border:2px solid var(--line);margin-left:6px;cursor:pointer}
